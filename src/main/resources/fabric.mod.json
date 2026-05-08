@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "sooty-chimneys-patch",
+	"version": "${version}",
+	"name": "Sooty Chimneys Patch",
+	"description": "A Polymer Patch mod for Sooty Chimneys",
+	"authors": [
+		"Sun_Phoen1x"
+	],
+    "contact": {
+      "discord": "https://discord.gg/czfFedprM4",
+      "source": "https://github.com/SunPhoen1x/Sooty-Chimneys-Polymer",
+      "modrinth": "https://modrinth.com/mod/sooty-chimneys-polymer"
+    },
+	"license": "MIT",
+	"icon": "assets/sooty-chimneys-patch/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "com.phoen1x.sootychimneyspatch.impl.SootyChimneysPatch"
+		]
+	},
+	"mixins": [
+		"sooty-chimneys-patch.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+        "sootychimneys": "*",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

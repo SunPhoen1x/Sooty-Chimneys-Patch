@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.phoen1x.sootychimneyspatch.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+      "SootyChimneysStatsMixin",
+      "SootyChimneysBlockEntityMixin",
+      "SootyChimneysOtherMixin",
+      "SootyChimneysRegisterMixin",
+      "ChimneyParticleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
